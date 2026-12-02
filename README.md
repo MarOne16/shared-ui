@@ -1,0 +1,37 @@
+# @portfolio/shared-ui
+
+An original React + TypeScript component library with a small design-token system. Built from
+scratch for portfolio use — no employer code.
+
+## What it demonstrates
+- A **design-token** source of truth (`tokens.ts`) driving every component
+- Accessible, typed, composable components: `Button`, `Input`, `Badge`, `Stack`
+- Clean public API via a single barrel export with types
+- Library build (ESM + `.d.ts`) ready to publish or consume via workspace
+
+## Components
+| Component | Highlights |
+|-----------|------------|
+| `Button`  | `primary` / `secondary` / `ghost`, three sizes, disabled state |
+| `Input`   | optional label, `invalid` state wired to `aria-invalid` |
+| `Badge`   | `neutral` / `success` / `danger` / `warning` tones |
+| `Stack`   | layout primitive (direction, token-based gap, align/justify) |
+
+## Use
+```bash
+npm install
+npm run build
+```
+```tsx
+import { Button, Input, Stack, tokens } from "@portfolio/shared-ui";
+
+<Stack gap="md">
+  <Input label="Email" placeholder="you@example.com" />
+  <Button variant="primary">Continue</Button>
+</Stack>
+```
+
+## Design philosophy
+Everything reads from `tokens`, so a single edit re-themes every component. The token shape is
+intentionally boring and framework-agnostic, so it can later be exported to CSS variables or a
+Figma sync without rewriting components.
