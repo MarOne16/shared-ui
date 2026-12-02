@@ -40,6 +40,11 @@ import { Button, Input, Stack, tokens } from "@portfolio/shared-ui";
 </Stack>;
 ```
 
+## Pre-commit hooks
+
+Husky + lint-staged run ESLint (`--fix`) and Prettier on staged files before each commit.
+Running `npm install` sets up the git hook automatically.
+
 ## Design philosophy
 
 Everything reads from `tokens`, so a single edit re-themes every component. The token shape is
