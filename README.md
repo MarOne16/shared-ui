@@ -1,7 +1,12 @@
 # @portfolio/shared-ui
 
+<!-- Replace <owner> once pushed: -->
+<!-- ![CI](https://github.com/<owner>/shared-ui/actions/workflows/ci.yml/badge.svg) -->
+
 An original React + TypeScript component library with a small design-token system. Built from
 scratch for portfolio use — no employer code.
+
+CI (`.github/workflows/ci.yml`) runs typecheck + library build on every push and PR.
 
 ## What it demonstrates
 - A **design-token** source of truth (`tokens.ts`) driving every component
