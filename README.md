@@ -6,7 +6,7 @@
 An original React + TypeScript component library with a small design-token system. Built from
 scratch for portfolio use — no employer code.
 
-CI (`.github/workflows/ci.yml`) runs typecheck + library build on every push and PR.
+CI (`.github/workflows/ci.yml`) runs typecheck + tests + library build on every push and PR.
 
 ## What it demonstrates
 
@@ -38,6 +38,15 @@ import { Button, Input, Stack, tokens } from "@portfolio/shared-ui";
   <Input label="Email" placeholder="you@example.com" />
   <Button variant="primary">Continue</Button>
 </Stack>;
+```
+
+## Tests
+
+Component tests with **Vitest + Testing Library** (jsdom) cover rendering, interaction
+(`onClick`, disabled), label/`aria-invalid` wiring, and token-driven styling.
+
+```bash
+npm test
 ```
 
 ## Pre-commit hooks
